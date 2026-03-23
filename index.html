@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>홍길동 | 프론트엔드 포트폴리오</title>
+    <meta
+      name="description"
+      content="사용자 경험을 제품 가치로 연결하는 프론트엔드 개발자 홍길동의 GitHub Pages 포트폴리오입니다."
+    />
+    <meta name="theme-color" content="#0f766e" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문 바로가기</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#hero" aria-label="첫 화면으로 이동">
+          <span class="brand-mark">H</span>
+          Hong Gil Dong
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="메뉴 열기"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="주요 섹션">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#journey">Journey</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section hero-section" id="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Frontend Portfolio</p>
+            <h1>
+              사용자가 머무르고 싶은 화면을 만드는
+              <span>프론트엔드 개발자 홍길동</span>
+            </h1>
+            <p class="hero-lead">
+              기획 의도를 빠르게 구조화하고, 유지보수 가능한 UI로 연결하는 일을
+              좋아합니다. 반응형 인터페이스, 컴포넌트 설계, 사용자 흐름 개선에
+              집중하며 제품 경험을 끝까지 다듬습니다.
+            </p>
+
+            <div class="hero-actions">
+              <a
+                class="button button-primary"
+                href="https://github.com/username"
+                target="_blank"
+                rel="noreferrer"
+              >
+                GitHub 보기
+              </a>
+              <a
+                class="button button-secondary"
+                href="mailto:hello@example.com"
+                target="_blank"
+                rel="noreferrer"
+              >
+                이메일 보내기
+              </a>
+              <a
+                class="button button-ghost"
+                href="assets/resume.pdf"
+                target="_blank"
+                rel="noreferrer"
+                data-resume-link
+                download="resume.pdf"
+              >
+                이력서 다운로드
+              </a>
+            </div>
+
+            <ul class="hero-tags" aria-label="핵심 키워드">
+              <li>React 기반 UI 설계 경험</li>
+              <li>디자인 시스템 정리와 문서화</li>
+              <li>협업 친화적인 코드 구조 선호</li>
+            </ul>
+          </div>
+
+          <div class="hero-panel reveal">
+            <article class="hero-card">
+              <p class="panel-kicker">Profile Snapshot</p>
+              <h2>채용 담당자가 빠르게 파악할 수 있도록 핵심만 정리했습니다.</h2>
+
+              <div class="stat-grid">
+                <div>
+                  <strong>3+</strong>
+                  <span>대표 프로젝트</span>
+                </div>
+                <div>
+                  <strong>4</strong>
+                  <span>주요 프론트엔드 스택</span>
+                </div>
+                <div>
+                  <strong>100%</strong>
+                  <span>반응형 레이아웃 대응</span>
+                </div>
+              </div>
+
+              <div class="focus-list">
+                <div>
+                  <p class="focus-label">집중 분야</p>
+                  <p>UI 구현, 상태 설계, 사용성 개선, 퍼포먼스 기본기</p>
+                </div>
+                <div>
+                  <p class="focus-label">선호 방식</p>
+                  <p>작게 만들고 빠르게 검증한 뒤, 반복적으로 다듬는 개발</p>
+                </div>
+                <div>
+                  <p class="focus-label">협업 스타일</p>
+                  <p>구현 의도 공유, 피드백 반영, 마감 전 사용성 점검을 중요하게 생각합니다.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">About</p>
+            <h2>문제의 맥락을 이해하고, 읽기 쉬운 인터페이스로 답합니다.</h2>
+            <p>
+              화면을 예쁘게 만드는 데서 멈추지 않고, 왜 이 구조가 필요한지부터
+              생각합니다. 사용자 흐름과 팀 협업 방식까지 고려해 구현하는
+              프론트엔드 개발자를 지향합니다.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <article class="card reveal">
+              <p>
+                복잡한 요구사항을 작은 UI 단위로 나누고, 재사용 가능한 구조로
+                정리하는 과정을 좋아합니다. 프로젝트를 진행할 때는 빠르게 동작하는
+                첫 버전을 만들고, 피드백을 반영하며 완성도를 높이는 방식에 익숙합니다.
+              </p>
+              <p>
+                특히 채용 과제나 개인 프로젝트에서는 사용자가 실제로 어떤 맥락에서
+                이 화면을 보게 되는지 상상하며 문구, 정보 밀도, 인터랙션 강도를
+                조절해왔습니다.
+              </p>
+            </article>
+
+            <div class="strength-grid">
+              <article class="card reveal">
+                <p class="strength-index">01</p>
+                <h3>구조화된 UI 구현</h3>
+                <p>
+                  반복되는 패턴을 컴포넌트 단위로 바라보고, 확장 가능한 레이아웃을
+                  우선 설계합니다.
+                </p>
+              </article>
+              <article class="card reveal">
+                <p class="strength-index">02</p>
+                <h3>명확한 커뮤니케이션</h3>
+                <p>
+                  작업 의도와 우선순위를 설명 가능한 상태로 유지해 협업 비용을
+                  줄입니다.
+                </p>
+              </article>
+              <article class="card reveal">
+                <p class="strength-index">03</p>
+                <h3>마감 직전 디테일 점검</h3>
+                <p>
+                  반응형 레이아웃, 포커스 상태, 텍스트 대비처럼 마지막 사용성을
+                  챙기는 편입니다.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Skills</p>
+            <h2>프론트엔드 기본기를 중심으로, 제품 경험을 완성하는 도구를 사용합니다.</h2>
+            <p>
+              첫 버전은 정적 사이트로 만들었지만, 실제 프로젝트에서는 컴포넌트 구조와
+              협업 흐름을 함께 고려해 기술을 선택합니다.
+            </p>
+          </div>
+
+          <div class="skill-grid">
+            <article class="card skill-card reveal">
+              <div class="skill-card-header">
+                <h3>Frontend Core</h3>
+                <span>Strong</span>
+              </div>
+              <ul class="chip-list">
+                <li>HTML5</li>
+                <li>CSS3 / SCSS</li>
+                <li>JavaScript ES6+</li>
+                <li>Responsive Web</li>
+                <li>Accessibility Basics</li>
+              </ul>
+              <p>
+                시맨틱 마크업, 레이아웃 설계, 인터랙션 구현과 같은 기본기를 안정적으로
+                다룹니다.
+              </p>
+            </article>
+
+            <article class="card skill-card reveal">
+              <div class="skill-card-header">
+                <h3>UI Engineering</h3>
+                <span>Hands-on</span>
+              </div>
+              <ul class="chip-list">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Styled Components</li>
+                <li>Design System</li>
+                <li>Storybook</li>
+              </ul>
+              <p>
+                반복되는 화면 요소를 일관성 있게 관리하고, 팀이 재사용하기 쉬운 형태로
+                정리하는 데 익숙합니다.
+              </p>
+            </article>
+
+            <article class="card skill-card reveal">
+              <div class="skill-card-header">
+                <h3>Collaboration & Delivery</h3>
+                <span>Practical</span>
+              </div>
+              <ul class="chip-list">
+                <li>Git / GitHub</li>
+                <li>Figma Handoff</li>
+                <li>REST API Integration</li>
+                <li>Notion / Docs</li>
+                <li>QA Checklists</li>
+              </ul>
+              <p>
+                기획, 디자인, 백엔드와의 연결 지점을 빠르게 파악하고 일정 안에서
+                결과물을 정리합니다.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Projects</p>
+            <h2>문제 해결 방식이 드러나는 대표 프로젝트를 추렸습니다.</h2>
+            <p>
+              프로젝트마다 맡은 역할, 사용 기술, 결과를 한 번에 읽을 수 있도록
+              정리했습니다.
+            </p>
+          </div>
+
+          <div class="project-grid">
+            <article class="card project-card reveal">
+              <div class="project-top">
+                <p class="project-label">Project 01</p>
+                <h3>Team Dashboard</h3>
+                <p class="project-summary">
+                  여러 팀의 업무 진행 상황을 한눈에 볼 수 있도록 만든 협업용 운영
+                  대시보드입니다.
+                </p>
+              </div>
+              <dl class="project-meta">
+                <div>
+                  <dt>역할</dt>
+                  <dd>프론트엔드 구조 설계, 반응형 레이아웃, 차트 UI 구현</dd>
+                </div>
+                <div>
+                  <dt>기술</dt>
+                  <dd>React, TypeScript, Chart Library, CSS Modules</dd>
+                </div>
+                <div>
+                  <dt>결과</dt>
+                  <dd>핵심 데이터 영역 우선순위를 재배치해 가독성과 탐색 속도를 개선</dd>
+                </div>
+              </dl>
+              <div class="project-links">
+                <a href="https://github.com/username/team-dashboard" target="_blank" rel="noreferrer">
+                  GitHub
+                </a>
+                <a href="https://username.github.io/team-dashboard/" target="_blank" rel="noreferrer">
+                  Demo
+                </a>
+              </div>
+            </article>
+
+            <article class="card project-card reveal">
+              <div class="project-top">
+                <p class="project-label">Project 02</p>
+                <h3>Study Flow</h3>
+                <p class="project-summary">
+                  학습 일정과 회고를 연결해 꾸준한 루틴을 만들 수 있도록 설계한
+                  개인 생산성 웹앱입니다.
+                </p>
+              </div>
+              <dl class="project-meta">
+                <div>
+                  <dt>역할</dt>
+                  <dd>UI 구현, 상태 관리, 일정 입력 흐름 개선, 주요 화면 QA</dd>
+                </div>
+                <div>
+                  <dt>기술</dt>
+                  <dd>React, Zustand, Firebase, Styled Components</dd>
+                </div>
+                <div>
+                  <dt>결과</dt>
+                  <dd>입력 단계를 줄여 첫 사용 시 이탈 가능성을 낮추고 작성 흐름을 단순화</dd>
+                </div>
+              </dl>
+              <div class="project-links">
+                <a href="https://github.com/username/study-flow" target="_blank" rel="noreferrer">
+                  GitHub
+                </a>
+                <a href="https://username.github.io/study-flow/" target="_blank" rel="noreferrer">
+                  Demo
+                </a>
+              </div>
+            </article>
+
+            <article class="card project-card reveal">
+              <div class="project-top">
+                <p class="project-label">Project 03</p>
+                <h3>Component Archive</h3>
+                <p class="project-summary">
+                  반복되는 UI 패턴을 정리하고 문서화하기 위해 만든 미니 디자인 시스템
+                  아카이브입니다.
+                </p>
+              </div>
+              <dl class="project-meta">
+                <div>
+                  <dt>역할</dt>
+                  <dd>컴포넌트 분류, 토큰 정리, 문서 템플릿 설계</dd>
+                </div>
+                <div>
+                  <dt>기술</dt>
+                  <dd>Storybook, SCSS, Design Tokens, GitHub Pages</dd>
+                </div>
+                <div>
+                  <dt>결과</dt>
+                  <dd>프로젝트 간 시각 규칙을 공유하기 쉬워지고 구현 속도 편차를 줄임</dd>
+                </div>
+              </dl>
+              <div class="project-links">
+                <a href="https://github.com/username/component-archive" target="_blank" rel="noreferrer">
+                  GitHub
+                </a>
+                <a href="https://username.github.io/component-archive/" target="_blank" rel="noreferrer">
+                  Demo
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="journey">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Journey</p>
+            <h2>경력 대신 학습 밀도와 프로젝트 경험이 보이도록 정리했습니다.</h2>
+            <p>
+              실무 경력이 아직 길지 않더라도, 어떤 방식으로 성장해왔는지가 보이면
+              채용 담당자가 포지션 적합성을 판단하기 쉬워집니다.
+            </p>
+          </div>
+
+          <div class="journey-grid">
+            <article class="card journey-card reveal">
+              <p class="journey-period">2025.03 - 2025.09</p>
+              <h3>프론트엔드 집중 학습 / 팀 프로젝트</h3>
+              <p>
+                React 기반 팀 프로젝트를 진행하며 컴포넌트 분리, 상태 흐름 설계,
+                협업용 Git 운영 방식을 반복 학습했습니다.
+              </p>
+            </article>
+
+            <article class="card journey-card reveal">
+              <p class="journey-period">2024.10 - 2025.02</p>
+              <h3>웹 퍼블리싱에서 인터랙티브 UI로 확장</h3>
+              <p>
+                정적 화면 구현을 넘어 실제 사용자 입력과 화면 상태가 연결되는 흐름을
+                다루기 시작했고, 접근성과 반응형 패턴을 집중적으로 정리했습니다.
+              </p>
+            </article>
+
+            <article class="card journey-card reveal">
+              <p class="journey-period">Ongoing</p>
+              <h3>꾸준히 개선하는 작업 습관</h3>
+              <p>
+                작은 프로젝트라도 배포까지 완료하고, 폴더 구조나 문서화 방식까지 남겨
+                다음 작업에 재사용 가능한 자산으로 만들고 있습니다.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div class="contact-card reveal">
+            <div class="contact-copy">
+              <p class="section-kicker">Contact</p>
+              <h2>함께 만들고 싶은 제품이 있다면 편하게 연락 주세요.</h2>
+              <p>
+                프론트엔드 포지션, 협업 프로젝트, 채용 관련 문의를 환영합니다.
+              </p>
+            </div>
+
+            <div class="contact-actions">
+              <a href="mailto:hello@example.com" target="_blank" rel="noreferrer">
+                hello@example.com
+              </a>
+              <a href="https://github.com/username" target="_blank" rel="noreferrer">
+                github.com/username
+              </a>
+              <a href="assets/resume.pdf" target="_blank" rel="noreferrer" data-resume-link>
+                Resume PDF
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>GitHub Pages 기반으로 제작한 정적 포트폴리오입니다.</p>
+        <a href="#hero">Back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>
